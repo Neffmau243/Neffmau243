@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246" role="img" aria-labelledby="title desc">
+<title id="title">02 — FIGHTCORE</title><desc id="desc">Registro de boxeadores, emparejamiento y carteleras en PDF. Vue · TypeScript · Pinia.</desc>
+<rect x="1" y="1" width="598" height="244" rx="16" fill="#1c2228" stroke="#39434c"/>
+<path d="M1 35V211" stroke="#a8c7ae" stroke-width="3"/>
+<g font-family="'Segoe UI', Arial, sans-serif">
+<text x="28" y="49" fill="#a8c7ae" font-size="22" font-family="Consolas, monospace">02</text>
+<text x="28" y="96" fill="#f5f0e8" font-size="36" font-weight="650">FIGHTCORE</text>
+<text x="28" y="144" fill="#c3cbd2" font-size="25">Registro de boxeadores, emparejamiento</text>
+<text x="28" y="178" fill="#c3cbd2" font-size="25">y carteleras en PDF.</text>
+<text x="28" y="222" fill="#a8c7ae" font-size="23">Vue · TypeScript · Pinia</text></g>
+<path d="M532 37h28v28m0-28-29 29" fill="none" stroke="#a8c7ae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

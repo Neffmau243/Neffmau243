@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390" role="img" aria-labelledby="title desc">
+  <title id="title">Neff — Backend developer</title>
+  <desc id="desc">Del backend a la experiencia. Python y Java; frontend en camino.</desc>
+  <rect width="600" height="390" rx="20" fill="#15191e"/>
+  <circle cx="542" cy="62" r="48" fill="none" stroke="#30373f"/>
+  <path d="M542 36v52m-26-26h52" stroke="#ff926b" stroke-width="2"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="36" y="49" font-size="22" fill="#c8cdd2">NEFFMAU243</text>
+    <text x="30" y="211" font-size="144" font-weight="750" letter-spacing="-8" fill="#f5f0e8">Neff<tspan fill="#ff926b">.</tspan></text>
+    <text x="36" y="264" font-size="30" fill="#f5f0e8">Del backend a la experiencia.</text>
+    <text x="36" y="320" font-size="24" fill="#ffb397">Python + Java</text>
+    <text x="36" y="355" font-size="24" fill="#aeb8c2">Frontend en camino.</text>
+  </g>
+</svg>

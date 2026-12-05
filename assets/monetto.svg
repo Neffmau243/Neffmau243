@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="184" viewBox="0 0 1200 184" role="img" aria-labelledby="title desc">
+  <title id="title">01 — Monetto</title>
+  <desc id="desc">Finanzas personales: ingresos, gastos, presupuestos y reportes. FastAPI, Vue, TypeScript y MySQL.</desc>
+  <rect x="1" y="1" width="1198" height="182" rx="16" fill="#1c2228" stroke="#39434c"/>
+  <path d="M1 35V149" stroke="#ff926b" stroke-width="3"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="32" y="55" fill="#ff926b" font-size="22" font-family="Consolas, monospace">01</text>
+    <text x="100" y="59" fill="#f5f0e8" font-size="34" font-weight="650">Monetto</text>
+    <text x="100" y="102" fill="#c3cbd2" font-size="24">Finanzas personales: ingresos, gastos, presupuestos y reportes.</text>
+    <text x="100" y="148" fill="#ffb397" font-size="20">FastAPI · Vue · TypeScript · MySQL</text>
+  </g>
+  <path d="M1106 59h28v28m0-28-29 29" fill="none" stroke="#ff926b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

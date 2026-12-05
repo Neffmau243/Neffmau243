@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Neff — Backend developer</title>
+  <desc id="desc">Del backend a la experiencia. Un diagrama conecta API, lógica y datos.</desc>
+  <rect width="1200" height="390" rx="20" fill="#15191e"/>
+  <path d="M720 0V390M960 0V390M1200 130H720M1200 260H720" stroke="#252b32"/>
+  <circle cx="960" cy="195" r="150" fill="none" stroke="#30373f"/>
+  <circle cx="960" cy="195" r="110" fill="none" stroke="#30373f" stroke-dasharray="3 9"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <circle cx="58" cy="50" r="5" fill="#ff926b"/>
+    <text x="76" y="57" font-size="20" fill="#c8cdd2" letter-spacing="2">NEFFMAU243 / BACKEND DEVELOPER</text>
+    <text x="48" y="225" font-size="154" font-weight="750" letter-spacing="-9" fill="#f5f0e8">Neff<tspan fill="#ff926b">.</tspan></text>
+    <text x="58" y="282" font-size="34" fill="#f5f0e8">Del backend a la experiencia.</text>
+    <text x="58" y="340" font-size="20" fill="#aeb8c2">PYTHON + JAVA<tspan dx="26" fill="#63707c">/</tspan><tspan dx="26">FRONTEND EN CAMINO</tspan></text>
+  </g>
+  <g stroke="#ff926b" stroke-width="2" fill="none">
+    <path d="M820 108H960V195H1085M960 195V290H820"/>
+    <circle cx="960" cy="195" r="8" fill="#ff926b" stroke="none"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="22" text-anchor="middle">
+    <rect x="750" y="80" width="140" height="56" rx="12" fill="#222a31" stroke="#424e58"/>
+    <text x="820" y="116" fill="#d6e7d7">API</text>
+    <rect x="1013" y="167" width="144" height="56" rx="12" fill="#ff926b"/>
+    <text x="1085" y="203" fill="#15191e">LÓGICA</text>
+    <rect x="750" y="262" width="140" height="56" rx="12" fill="#222a31" stroke="#424e58"/>
+    <text x="820" y="298" fill="#d6e7d7">DATOS</text>
+  </g>
+  <path d="M1150 337v18m-9-9h18" stroke="#a8c7ae" stroke-width="2"/>
+</svg>
