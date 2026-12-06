@@ -14,32 +14,13 @@ Soy **Neff**, desarrollador enfocado en **frontend**. Me gusta dar forma a las i
 | Vue · TypeScript · JavaScript | Python · FastAPI |
 | HTML · CSS · Pinia | Java · Spring Boot · MySQL |
 
-### Selecciona un proyecto
+### Proyectos
 
-<a href="https://github.com/Neffmau243/FIGHTCORE">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-fightcore-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-fightcore.svg" width="100%" alt="FIGHTCORE — Registro de boxeadores, emparejamiento y carteleras en PDF. Vue, TypeScript y Pinia. Abrir repositorio." />
-  </picture>
-</a>
+- **[FIGHTCORE](https://github.com/Neffmau243/FIGHTCORE)** — Gestión de combates de boxeo.
+- **[FocusPoint](https://github.com/Neffmau243/FocusPoint)** — Portafolio y reservas de fotografía.
+- **[Monetto](https://github.com/Neffmau243/Monetto)** — Finanzas personales y presupuestos.
 
-<a href="https://github.com/Neffmau243/FocusPoint">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-focuspoint-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-focuspoint.svg" width="100%" alt="FocusPoint — Web de fotografía con portafolio, servicios y reservas. HTML, CSS y JavaScript. Abrir repositorio." />
-  </picture>
-</a>
-
-<a href="https://github.com/Neffmau243/Monetto">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-monetto-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-monetto.svg" width="100%" alt="Monetto — Finanzas personales: ingresos, gastos, presupuestos y reportes. Vue, TypeScript, FastAPI y MySQL. Abrir repositorio." />
-  </picture>
-</a>
-
-<p align="right">
-  <a href="https://github.com/Neffmau243?tab=repositories">Explorar mis repositorios ↗</a>
-</p>
+[Ver todos los repositorios](https://github.com/Neffmau243?tab=repositories)
 
 ---
 
