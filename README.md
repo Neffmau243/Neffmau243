@@ -5,14 +5,11 @@
   </picture>
 </p>
 
-Soy **Neff**, desarrollador enfocado en **frontend**. Me gusta dar forma a las ideas con **Vue, TypeScript y CSS**, y seguir afinando el diseño y la experiencia de cada interfaz. También trabajo con backend para conectar todas las piezas.
+<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-about.svg" width="600" alt="Soy Neff, desarrollador enfocado en frontend. Me gusta dar forma a las ideas con Vue, TypeScript y CSS, y seguir afinando el diseño y la experiencia de cada interfaz. También trabajo con backend para conectar todas las piezas." /></p>
 
-### Mi inventario
+<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory-heading.svg" width="240" alt="Mi inventario" /></h3>
 
-| Frontend | También en mi stack |
-| :--- | :--- |
-| Vue · TypeScript · JavaScript | Python · FastAPI |
-| HTML · CSS · Pinia | Java · Spring Boot · MySQL |
+<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory.svg" width="600" alt="Frontend: Vue, TypeScript, JavaScript, HTML, CSS y Pinia. También en mi stack: Python, FastAPI, Java, Spring Boot y MySQL." /></p>
 
 <h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-heading.svg" width="180" alt="Proyectos" /></h3>
 
