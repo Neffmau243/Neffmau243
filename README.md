@@ -1,26 +1,26 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-banner-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-banner.svg" width="100%" alt="Neff — Frontend developer. Escena pixel art animada de un setup gamer bajo una noche azul." />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-banner-mobile.svg?v=motion2" />
+    <img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/pixel-banner.svg?v=motion2" width="100%" alt="Neff — Frontend developer. Escena pixel art animada de un setup gamer bajo una noche azul." />
   </picture>
 </p>
 
-<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-about.svg" width="600" alt="Soy Neff, desarrollador enfocado en frontend. Me gusta dar forma a las ideas con Vue, TypeScript y CSS, y seguir afinando el diseño y la experiencia de cada interfaz. También trabajo con backend para conectar todas las piezas." /></p>
+<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-about.svg?v=motion2" width="600" alt="Soy Neff, desarrollador enfocado en frontend. Me gusta dar forma a las ideas con Vue, TypeScript y CSS, y seguir afinando el diseño y la experiencia de cada interfaz. También trabajo con backend para conectar todas las piezas." /></p>
 
-<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory-heading.svg" width="240" alt="Mi inventario" /></h3>
+<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory-heading.svg?v=motion2" width="240" alt="Mi inventario" /></h3>
 
-<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory.svg" width="600" alt="Frontend: Vue, TypeScript, JavaScript, HTML, CSS y Pinia. También en mi stack: Python, FastAPI, Java, Spring Boot y MySQL." /></p>
+<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-inventory.svg?v=motion2" width="600" alt="Frontend: Vue, TypeScript, JavaScript, HTML, CSS y Pinia. También en mi stack: Python, FastAPI, Java, Spring Boot y MySQL." /></p>
 
-<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-heading.svg" width="180" alt="Proyectos" /></h3>
+<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-heading.svg?v=motion2" width="180" alt="Proyectos" /></h3>
 
 <p>
-  <a href="https://github.com/Neffmau243/FIGHTCORE"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-fightcore.svg" width="600" alt="FIGHTCORE — Gestión de combates de boxeo. Abrir repositorio." /></a><br />
-  <a href="https://github.com/Neffmau243/FocusPoint"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-focuspoint.svg" width="600" alt="FocusPoint — Portafolio y reservas de fotografía. Abrir repositorio." /></a><br />
-  <a href="https://github.com/Neffmau243/Monetto"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-monetto.svg" width="600" alt="Monetto — Finanzas personales y presupuestos. Abrir repositorio." /></a>
+  <a href="https://github.com/Neffmau243/FIGHTCORE"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-fightcore.svg?v=motion2" width="600" alt="FIGHTCORE — Gestión de combates de boxeo. Abrir repositorio." /></a><br />
+  <a href="https://github.com/Neffmau243/FocusPoint"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-focuspoint.svg?v=motion2" width="600" alt="FocusPoint — Portafolio y reservas de fotografía. Abrir repositorio." /></a><br />
+  <a href="https://github.com/Neffmau243/Monetto"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-monetto.svg?v=motion2" width="600" alt="Monetto — Finanzas personales y presupuestos. Abrir repositorio." /></a>
 </p>
 
-[Ver todos los repositorios](https://github.com/Neffmau243?tab=repositories)
+<p><a href="https://github.com/Neffmau243?tab=repositories"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-repositories.svg?v=motion2" width="210" alt="Ver todos los repositorios" /></a></p>
 
 ---
 
-**Mi siguiente nivel:** seguir creciendo en frontend y UX/UI, construyendo interfaces que se vean bien y sean cómodas de usar.
+<p><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/profile-next.svg?v=motion2" width="600" alt="Mi siguiente nivel: seguir creciendo en frontend y UX/UI, construyendo interfaces que se vean bien y sean cómodas de usar." /></p>
