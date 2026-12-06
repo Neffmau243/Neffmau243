@@ -14,11 +14,13 @@ Soy **Neff**, desarrollador enfocado en **frontend**. Me gusta dar forma a las i
 | Vue · TypeScript · JavaScript | Python · FastAPI |
 | HTML · CSS · Pinia | Java · Spring Boot · MySQL |
 
-### Proyectos
+<h3><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-heading.svg" width="180" alt="Proyectos" /></h3>
 
-- **[FIGHTCORE](https://github.com/Neffmau243/FIGHTCORE)** — Gestión de combates de boxeo.
-- **[FocusPoint](https://github.com/Neffmau243/FocusPoint)** — Portafolio y reservas de fotografía.
-- **[Monetto](https://github.com/Neffmau243/Monetto)** — Finanzas personales y presupuestos.
+<p>
+  <a href="https://github.com/Neffmau243/FIGHTCORE"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-fightcore.svg" width="600" alt="FIGHTCORE — Gestión de combates de boxeo. Abrir repositorio." /></a><br />
+  <a href="https://github.com/Neffmau243/FocusPoint"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-focuspoint.svg" width="600" alt="FocusPoint — Portafolio y reservas de fotografía. Abrir repositorio." /></a><br />
+  <a href="https://github.com/Neffmau243/Monetto"><img src="https://raw.githubusercontent.com/Neffmau243/Neffmau243/main/assets/menu-monetto.svg" width="600" alt="Monetto — Finanzas personales y presupuestos. Abrir repositorio." /></a>
+</p>
 
 [Ver todos los repositorios](https://github.com/Neffmau243?tab=repositories)
 
